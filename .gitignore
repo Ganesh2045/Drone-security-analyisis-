@@ -1,0 +1,25 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# OS & Local Tooling
+.DS_Store
+.agents/
+
+# Local Vector DB / Cache / Large Media Assets
+qdrant_db/
+*.db
+*.sqlite
+*.sqlite3
+raw_clips/
+data/sample_patrol.mp4
+data/uploaded_patrol.mp4
+data/uploaded_telemetry.json

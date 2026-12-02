@@ -1,0 +1,233 @@
+[
+  {
+    "timestamp_sec": 0,
+    "clock_time": "00:01:00",
+    "zone": "Main Gate",
+    "motion_score_pct": 100.0,
+    "ollama_model": "qwen2.5vl:7b",
+    "ollama_latency_ms": 4709.8,
+    "ollama_caption": "A road with directional markings and greenery on both sides, no visible vehicles or people, at 00:01:00 in the Main Gate zone at 30.0m altitude.",
+    "ollama_objects": [
+      "trees",
+      "road signs",
+      "fence"
+    ],
+    "gemini_model": "gemini-2.5-flash",
+    "gemini_latency_ms": 8572.3,
+    "gemini_caption": "At 00:01:00, a drone patrolling the Main Gate at 30.0m altitude observes a multi-lane road with two cars, extensive greenery, and an elevated bridge in the background under an overcast sky.",
+    "gemini_objects": [
+      "white sedan",
+      "silver sedan",
+      "multiple street lights",
+      "blue directional road signs with Chinese text",
+      "power transmission towers",
+      "elevated bridge/road structure",
+      "extensive green trees and bushes",
+      "metal fences",
+      "red banner with Chinese text",
+      "blue circular directional sign with white arrow",
+      "road markings including arrows for straight, left turn, right turn, and U-turn",
+      "traffic light gantries"
+    ]
+  },
+  {
+    "timestamp_sec": 1,
+    "clock_time": "00:01:01",
+    "zone": "Main Gate",
+    "motion_score_pct": 25.82,
+    "ollama_model": "qwen2.5vl:7b",
+    "ollama_latency_ms": 19776.6,
+    "ollama_caption": "A silver car drives on a multi-lane road under a bridge, with greenery on both sides at 00:01:01.",
+    "ollama_objects": [
+      "silver car on the right side of the road"
+    ],
+    "gemini_model": "gemini-2.5-flash",
+    "gemini_latency_ms": 7218.7,
+    "gemini_caption": "At 00:01:01, a silver sedan is stationary in the left lane and a silver minivan is moving in the right lane on a multi-lane road near the Main Gate, with an overpass and extensive greenery visible.",
+    "gemini_objects": [
+      "silver sedan",
+      "silver minivan (license plate AN EL859)",
+      "overhead road signs (blue with white text)",
+      "streetlights",
+      "power transmission towers",
+      "bridge/overpass",
+      "road markings (turn arrows, pedestrian crossings)",
+      "fences",
+      "red warning banner with Chinese text",
+      "blue directional arrow sign",
+      "green trees and vegetation",
+      "traffic cameras/sensors"
+    ]
+  },
+  {
+    "timestamp_sec": 2,
+    "clock_time": "00:01:02",
+    "zone": "Main Gate",
+    "motion_score_pct": 21.82,
+    "ollama_model": "qwen2.5vl:7b",
+    "ollama_latency_ms": 22606.2,
+    "ollama_caption": "a silver car and a white car are driving on a road bordered by trees and grass, with a bridge in the background at 00:01:02.",
+    "ollama_objects": [
+      "silver car on the right side of the road",
+      "white car in the center of the road",
+      "trees and grass along the roadside"
+    ],
+    "gemini_model": "gemini-2.5-flash",
+    "gemini_latency_ms": 7283.1,
+    "gemini_caption": "At 00:01:02, a drone patrolling at 31.2m over the Main Gate observes a silver minivan driving and a silver car stationary on a multi-lane road surrounded by greenery and an elevated bridge in the background.",
+    "gemini_objects": [
+      "silver minivan",
+      "silver car",
+      "multiple streetlights",
+      "road signs (blue with white text/symbols)",
+      "overhead gantry with cameras",
+      "elevated bridge",
+      "transmission tower",
+      "trees and greenery",
+      "red and white banner with Chinese text",
+      "blue circular directional sign"
+    ]
+  },
+  {
+    "timestamp_sec": 3,
+    "clock_time": "00:01:03",
+    "zone": "Main Gate",
+    "motion_score_pct": 17.22,
+    "ollama_model": "qwen2.5vl:7b",
+    "ollama_latency_ms": 22236.0,
+    "ollama_caption": "A white car is driving on a road with clear markings and greenery on both sides.",
+    "ollama_objects": [
+      "white car on the road"
+    ],
+    "gemini_model": "gemini-2.5-flash",
+    "gemini_latency_ms": 7000.9,
+    "gemini_caption": "At 00:01:03, a drone patrolling at 31.7m altitude over the Main Gate shows a multi-lane road with three vehicles, extensive green foliage, overhead signs, and power lines under an overcast sky.",
+    "gemini_objects": [
+      "silver sedan",
+      "white sedan",
+      "silver minivan",
+      "multiple street lights",
+      "overhead road signs",
+      "power transmission towers",
+      "bridge/overpass",
+      "extensive green trees and bushes",
+      "road markings including turn arrows",
+      "red and white informational sign",
+      "blue directional sign with white arrow"
+    ]
+  },
+  {
+    "timestamp_sec": 4,
+    "clock_time": "00:01:04",
+    "zone": "Main Gate",
+    "motion_score_pct": 18.49,
+    "ollama_model": "qwen2.5vl:7b",
+    "ollama_latency_ms": 23204.4,
+    "ollama_caption": "cars are driving on a multi-lane road with greenery on both sides at 00:01:04",
+    "ollama_objects": [
+      "cars on the road"
+    ],
+    "gemini_model": "gemini-2.5-flash",
+    "gemini_latency_ms": 7128.5,
+    "gemini_caption": "At 00:01:04, a drone patrolling the Main Gate area at 32.1m altitude observes three cars on a multi-lane road, with an elevated highway and green vegetation in the background.",
+    "gemini_objects": [
+      "silver sedan",
+      "white sedan",
+      "silver sedan",
+      "multiple street lights",
+      "overhead road signs with Chinese text",
+      "blue circular directional sign with white arrow",
+      "elevated highway/bridge",
+      "power transmission towers",
+      "fences",
+      "sidewalk",
+      "green trees and bushes",
+      "red banner with Chinese text"
+    ]
+  },
+  {
+    "timestamp_sec": 5,
+    "clock_time": "00:01:05",
+    "zone": "Main Gate",
+    "motion_score_pct": 24.4,
+    "ollama_model": "qwen2.5vl:7b",
+    "ollama_latency_ms": 6259.6,
+    "ollama_caption": "cars are moving on the road at 00:01:05 in the Main Gate zone at an altitude of 32.4m.",
+    "ollama_objects": [
+      "cars on the road"
+    ],
+    "gemini_model": "gemini-2.5-flash",
+    "gemini_latency_ms": 7314.4,
+    "gemini_caption": "At 00:01:05, a drone patrolling at 32.4m altitude over the Main Gate zone observes a multi-lane road with several vehicles, extensive greenery, and overhead road signs.",
+    "gemini_objects": [
+      "Silver sedan (license plate \u6caa Z 6519)",
+      "White van",
+      "White sedan",
+      "Multiple distant cars",
+      "Overhead road signs with Chinese text and arrows",
+      "Street lights",
+      "Power transmission towers",
+      "Overpass/bridge",
+      "Extensive green trees and vegetation",
+      "Red banner with Chinese text",
+      "Blue circular road sign with white down arrow",
+      "Road markings (turn arrows, straight arrows, crosswalks)",
+      "Metal fences"
+    ]
+  },
+  {
+    "timestamp_sec": 6,
+    "clock_time": "00:01:06",
+    "zone": "Main Gate",
+    "motion_score_pct": 16.11,
+    "ollama_model": "qwen2.5vl:7b",
+    "ollama_latency_ms": 27128.2,
+    "ollama_caption": "a silver car is driving on a multi-lane road with a white car further down, under a bridge, with trees and a fence on the left side and a road sign on the right side.",
+    "ollama_objects": [
+      "silver car in the foreground",
+      "white car further down the road"
+    ],
+    "gemini_model": "gemini-2.5-flash",
+    "gemini_latency_ms": 6163.2,
+    "gemini_caption": "At 00:01:06, a drone patrolling at 32.5m altitude over the Main Gate area observes a multi-lane road with a silver sedan, a white van, and a white car, surrounded by green vegetation, streetlights, and overhead infrastructure.",
+    "gemini_objects": [
+      "silver sedan",
+      "white van",
+      "white car",
+      "multiple blue road signs with white text/symbols",
+      "multiple streetlights",
+      "overhead gantry with cameras",
+      "power transmission towers",
+      "bridge/overpass",
+      "green trees and vegetation",
+      "red banner with Chinese text",
+      "fences"
+    ]
+  },
+  {
+    "timestamp_sec": 7,
+    "clock_time": "00:01:07",
+    "zone": "Main Gate",
+    "motion_score_pct": 24.32,
+    "ollama_model": "qwen2.5vl:7b",
+    "ollama_latency_ms": 25597.1,
+    "ollama_caption": "cars are moving on the road in the Main Gate zone at 00:01:07 with an altitude of 32.5m.",
+    "ollama_objects": [
+      "cars on the road"
+    ],
+    "gemini_model": "gemini-2.5-flash",
+    "gemini_latency_ms": 55368.2,
+    "gemini_caption": "At 00:01:07, a drone patrolling at 32.5m over the Main Gate captures a road with a silver sedan and a white van, surrounded by green vegetation and an elevated bridge in the background.",
+    "gemini_objects": [
+      "silver sedan (Citroen C4) with license plate \u6caaG 28530",
+      "white van",
+      "multiple street lights",
+      "multiple blue road signs with Chinese text",
+      "power transmission towers",
+      "elevated bridge/overpass",
+      "extensive green vegetation and trees",
+      "red banner with Chinese text",
+      "blue circular directional sign with a white arrow"
+    ]
+  }
+]
