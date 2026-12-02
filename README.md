@@ -49,6 +49,7 @@ flytbase-drone-security-agent/
 ├── data/
 │   └── telemetry.json            # Sample per-second midnight patrol telemetry
 ├── docs/
+│   ├── TESTING.md                # Comprehensive testing, alert & scalability guide
 │   └── vlm_bakeoff_results.json  # Cached Ollama vs. Gemini benchmark output
 ├── scripts/
 │   ├── stitch_clip.py            # Stitches raw image frames -> MP4 + telemetry.json
@@ -173,7 +174,22 @@ Then open the URL printed in the terminal (typically `http://localhost:8501`).
 
 ---
 
-## 5. AI Tooling & Engineering Notes
+## 5. Testing & Validation
+
+Full validation details—including test suite coverage, security/emergency alert scenarios (`LOITERING`, `REPEAT_VEHICLE`, after-hours escalation, cooldown suppression), dynamic `.mp4` upload & `[start_sec, end_sec]` edge cases, service resilience, and 100-frame scalability methodology—are documented in **[docs/TESTING.md](docs/TESTING.md)**.
+
+Quick verification commands (with `.venv` activated):
+
+```bash
+source .venv/bin/activate
+python -m pytest -s
+```
+
+- **Observed Baseline (`tests/test_agent.py` + `tests/test_scalability.py`)**: `3 passed` — 100-frame stress test achieved `total=0.061s`, `throughput=1644.7 frames/s`, `p95_agent_latency=0.56ms` (threshold `< 250.0ms`).
+
+---
+
+## 6. AI Tooling & Engineering Notes
 
 - **AI Tooling Used**: Built and iterated with **Antigravity (`agy`)** for rapid prototyping, code refactoring, and automated verification alongside **`gemini-2.5-flash`** (cloud VLM baseline) and local **Ollama** models (`qwen2.5vl:7b` for vision captioning and `qwen2.5:7b` / `qwen2.5:7b-instruct` for Q&A synthesis).
 - **Key Debugging & Engineering Fixes**:
