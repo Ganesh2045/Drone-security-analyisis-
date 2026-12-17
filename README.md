@@ -1,4 +1,4 @@
-# FlytBase Drone Security Analyst Agent
+# Drone Security Analyst Agent
 
 An end-to-end prototype for autonomous drone patrol video analysis combining motion-gated keyframe extraction, synchronized telemetry, Vision-Language Model (VLM) scene understanding (local **Ollama** or **Gemini**), a stateful **LangGraph** security rule engine, **Qdrant** hybrid frame indexing, local-LLM follow-up Q&A synthesis, and an interactive **Streamlit** operations dashboard.
 
